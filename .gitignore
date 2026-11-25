@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales y compilación
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Caché
+*.cache
+*.tmp
+*.log
+
+# Archivos generados
+*.ispac
+
+# Configuraciones locales
+*.dtproj.user

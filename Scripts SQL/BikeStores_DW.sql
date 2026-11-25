@@ -1,0 +1,5 @@
+CREATE DATABASE BikeStores_DW;
+GO
+
+USE BikeStores_DW;
+GO
