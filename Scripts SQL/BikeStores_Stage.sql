@@ -1,3 +1,7 @@
+/*
+	Aquí esta la creación de la base de staging, es la primera parte del orquestador
+*/
+
 CREATE DATABASE BikeStores_Stage;
 GO
 
@@ -14,63 +18,47 @@ CREATE TABLE production.categories (
 	category_id INT,
 	category_name VARCHAR (255) NOT NULL
 );
-GO
 
 CREATE TABLE production.brands (
 	brand_id INT,
 	brand_name VARCHAR (255) NOT NULL
 );
-GO
 
 CREATE TABLE production.products (
-	product_id INT PRIMARY KEY,
+	product_id INT,
 	product_name VARCHAR (255) NOT NULL,
 	brand_id INT NOT NULL,
 	category_id INT NOT NULL,
 	model_year SMALLINT NOT NULL,
 	list_price DECIMAL (10, 2) NOT NULL,
 );
-GO
 
 CREATE TABLE sales.customers (
-	customer_id INT PRIMARY KEY,
+	customer_id INT,
 	first_name VARCHAR (255) NOT NULL,
 	last_name VARCHAR (255) NOT NULL,
-	phone VARCHAR (25),
-	email VARCHAR (255) NOT NULL,
-	street VARCHAR (255),
 	city VARCHAR (50),
-	state VARCHAR (25),
-	zip_code VARCHAR (5)
+	state VARCHAR (25)
 );
-GO
 
 CREATE TABLE sales.stores (
-	store_id INT PRIMARY KEY,
+	store_id INT,
 	store_name VARCHAR (255) NOT NULL,
-	phone VARCHAR (25),
-	email VARCHAR (255),
-	street VARCHAR (255),
 	city VARCHAR (255),
 	state VARCHAR (10),
-	zip_code VARCHAR (5)
 );
-GO
 
 CREATE TABLE sales.staffs (
-	staff_id INT PRIMARY KEY,
+	staff_id INT,
 	first_name VARCHAR (50) NOT NULL,
 	last_name VARCHAR (50) NOT NULL,
-	email VARCHAR (255) NOT NULL UNIQUE,
-	phone VARCHAR (25),
 	active tinyint NOT NULL,
 	store_id INT NOT NULL,
 	manager_id INT,
 );
-GO
 
 CREATE TABLE sales.orders (
-	order_id INT PRIMARY KEY,
+	order_id INT,
 	customer_id INT,
 	order_status tinyint NOT NULL,
 	order_date DATE NOT NULL,
@@ -79,7 +67,6 @@ CREATE TABLE sales.orders (
 	store_id INT NOT NULL,
 	staff_id INT NOT NULL,
 );
-GO
 
 CREATE TABLE sales.order_items (
 	order_id INT,
@@ -87,15 +74,19 @@ CREATE TABLE sales.order_items (
 	product_id INT NOT NULL,
 	quantity INT NOT NULL,
 	list_price DECIMAL (10, 2) NOT NULL,
-	discount DECIMAL (4, 2) NOT NULL DEFAULT 0,
-	PRIMARY KEY (order_id, item_id),
+	discount DECIMAL (4, 2) NOT NULL DEFAULT 0
 );
-GO
 
 CREATE TABLE production.stocks (
 	store_id INT,
 	product_id INT,
 	quantity INT,
-	PRIMARY KEY (store_id, product_id),
 );
-GO
+
+-------------- Consulta para validar que el extract se hice de forma correcta ----------------------
+-- Se hace despues de ejecutar el orquestador en visual studio, entonces no se asuste si al inicio el 
+-- de Stage queda en cero
+SELECT
+	'ordenes' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.sales.orders) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.sales.orders) as 'Stage'

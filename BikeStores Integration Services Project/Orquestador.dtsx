@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="3"
-  DTS:VersionGUID="{80586E05-4572-4439-B9DC-D43B60ACBA26}">
+  DTS:VersionBuild="7"
+  DTS:VersionGUID="{898CE9E2-D999-4C36-9B11-4E3DB3B98201}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -248,6 +248,17 @@
           DTS:To="Package\Extract\Stores" />
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Transform"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Contenedor de secuencias"
+      DTS:DTSID="{4E2D75F3-2837-4F1F-9AF2-3B41363EE42D}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Transform">
+      <DTS:Variables />
+      <DTS:Executables />
+    </DTS:Executable>
   </DTS:Executables>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
@@ -476,10 +487,24 @@
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="394,692"
-          Size="394,735"
+          PanelSize="349,692"
+          Size="349,735"
           Id="Package\Extract"
-          TopLeft="43,23" />
+          TopLeft="48,57" />
+        <AnnotationLayout
+          Text="Creación de la base de datos de staging, primera fase del ETL: Extract"
+          ParentId="Package"
+          FontInfo="{assembly:Null}"
+          Size="312,60"
+          Id="b29ca448-7c75-4c74-9ae3-b758d4d1d8e8"
+          TopLeft="58,4" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="205,55"
+          Size="205,98"
+          Id="Package\Transform"
+          TopLeft="469,55" />
       </GraphLayout>
     </LayoutInfo>
   </Package>

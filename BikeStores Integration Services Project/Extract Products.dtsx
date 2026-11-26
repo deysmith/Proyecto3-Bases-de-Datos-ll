@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Products"
   DTS:PackageType="5"
-  DTS:VersionBuild="19"
-  DTS:VersionGUID="{720C72E0-53AA-487C-AA5C-E8CC8CE5B53D}">
+  DTS:VersionBuild="20"
+  DTS:VersionGUID="{FE37D9C2-9860-4A34-B317-2E8BE29CC405}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -31,7 +31,7 @@
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{F9AC566D-2F37-4AFB-85EB-4DD21B0BCD0D}"
-          SQLTask:SqlStatementSource="CREATE TABLE production.products (&#xA;&#x9;product_id INT PRIMARY KEY,&#xA;&#x9;product_name VARCHAR (255) NOT NULL,&#xA;&#x9;brand_id INT NOT NULL,&#xA;&#x9;category_id INT NOT NULL,&#xA;&#x9;model_year SMALLINT NOT NULL,&#xA;&#x9;list_price DECIMAL (10, 2) NOT NULL,&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="CREATE TABLE production.products (&#xA;&#x9;product_id INT,&#xA;&#x9;product_name VARCHAR (255) NOT NULL,&#xA;&#x9;brand_id INT NOT NULL,&#xA;&#x9;category_id INT NOT NULL,&#xA;&#x9;model_year SMALLINT NOT NULL,&#xA;&#x9;list_price DECIMAL (10, 2) NOT NULL,&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable

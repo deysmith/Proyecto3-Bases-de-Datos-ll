@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Brands"
   DTS:PackageType="5"
-  DTS:VersionBuild="23"
-  DTS:VersionGUID="{B055AB6B-53BE-42C1-BD40-8EAF423054B4}">
+  DTS:VersionBuild="27"
+  DTS:VersionGUID="{BD5B3B5A-51CD-4447-B061-AC3577046DA2}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
