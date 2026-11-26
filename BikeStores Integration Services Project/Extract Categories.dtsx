@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Categories"
   DTS:PackageType="5"
-  DTS:VersionBuild="21"
-  DTS:VersionGUID="{EE337A7B-F169-482F-B5A8-9504D73E24B5}">
+  DTS:VersionBuild="25"
+  DTS:VersionGUID="{05020716-E232-41C0-9AEB-B2B46DCBEB5A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -365,7 +365,7 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="155,42"
+          Size="143,42"
           Id="Package\Create Table"
           TopLeft="51,91" />
         <NodeLayout
@@ -378,7 +378,7 @@
           TopLeft="51,17" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Restricción]"
-          TopLeft="128.5,59">
+          TopLeft="125.5,59">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -400,7 +400,7 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Restricción 1]"
-          TopLeft="128.5,133">
+          TopLeft="125.5,133">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"

@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Orders"
   DTS:PackageType="5"
-  DTS:VersionBuild="28"
-  DTS:VersionGUID="{290F1901-37F0-48B9-926F-BF4173F8EDA0}">
+  DTS:VersionBuild="29"
+  DTS:VersionGUID="{C208F2CF-4716-4D37-B0B2-235B51D54980}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -31,7 +31,7 @@
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{F9AC566D-2F37-4AFB-85EB-4DD21B0BCD0D}"
-          SQLTask:SqlStatementSource="CREATE TABLE sales.orders (&#xA;&#x9;order_id INT PRIMARY KEY,&#xA;&#x9;customer_id INT,&#xA;&#x9;order_status tinyint NOT NULL,&#xA;&#x9;order_date DATE NOT NULL,&#xA;&#x9;required_date DATE NOT NULL,&#xA;&#x9;shipped_date DATE,&#xA;&#x9;store_id INT NOT NULL,&#xA;&#x9;staff_id INT NOT NULL,&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="CREATE TABLE sales.orders (&#xA;&#x9;order_id INT,&#xA;&#x9;customer_id INT,&#xA;&#x9;order_status tinyint NOT NULL,&#xA;&#x9;order_date DATE NOT NULL,&#xA;&#x9;required_date DATE NOT NULL,&#xA;&#x9;shipped_date DATE,&#xA;&#x9;store_id INT NOT NULL,&#xA;&#x9;staff_id INT NOT NULL,&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable

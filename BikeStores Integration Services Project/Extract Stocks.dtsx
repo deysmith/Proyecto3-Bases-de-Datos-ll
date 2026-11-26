@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Stocks"
   DTS:PackageType="5"
-  DTS:VersionBuild="27"
-  DTS:VersionGUID="{A61BC3BF-9E4A-40C2-B65B-50D0CC465DEF}">
+  DTS:VersionBuild="28"
+  DTS:VersionGUID="{65C438E7-503C-4EAA-8D9F-75DF98DDEE76}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -31,7 +31,7 @@
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{F9AC566D-2F37-4AFB-85EB-4DD21B0BCD0D}"
-          SQLTask:SqlStatementSource="CREATE TABLE production.stocks (&#xA;&#x9;store_id INT,&#xA;&#x9;product_id INT,&#xA;&#x9;quantity INT,&#xA;&#x9;PRIMARY KEY (store_id, product_id),&#xA;);&#xA;GO&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="CREATE TABLE production.stocks (&#xA;&#x9;store_id INT,&#xA;&#x9;product_id INT,&#xA;&#x9;quantity INT,&#xA;);&#xA;GO&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable

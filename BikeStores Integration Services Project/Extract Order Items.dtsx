@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Order Items"
   DTS:PackageType="5"
-  DTS:VersionBuild="24"
-  DTS:VersionGUID="{558FB08F-32C3-4414-9615-4B54A1C66B57}">
+  DTS:VersionBuild="27"
+  DTS:VersionGUID="{F49306C2-F1AD-48C0-98F6-8C595A948F24}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -31,7 +31,7 @@
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{F9AC566D-2F37-4AFB-85EB-4DD21B0BCD0D}"
-          SQLTask:SqlStatementSource="CREATE TABLE sales.order_items (&#xA;&#x9;order_id INT,&#xA;&#x9;item_id INT,&#xA;&#x9;product_id INT NOT NULL,&#xA;&#x9;quantity INT NOT NULL,&#xA;&#x9;list_price DECIMAL (10, 2) NOT NULL,&#xA;&#x9;discount DECIMAL (4, 2) NOT NULL DEFAULT 0,&#xA;&#x9;PRIMARY KEY (order_id, item_id),&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="CREATE TABLE sales.order_items (&#xA;&#x9;order_id INT,&#xA;&#x9;item_id INT,&#xA;&#x9;product_id INT NOT NULL,&#xA;&#x9;quantity INT NOT NULL,&#xA;&#x9;list_price DECIMAL (10, 2) NOT NULL,&#xA;&#x9;discount DECIMAL (4, 2) NOT NULL DEFAULT 0,&#xA;);&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable
