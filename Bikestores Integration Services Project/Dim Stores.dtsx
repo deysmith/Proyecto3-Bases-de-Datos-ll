@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Dim Stores"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{11165FFF-B1A3-4248-AA5B-6F0FC00E7054}">
+  DTS:VersionBuild="6"
+  DTS:VersionGUID="{3817F768-9EE4-4434-A489-AEFB8889A9B5}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />

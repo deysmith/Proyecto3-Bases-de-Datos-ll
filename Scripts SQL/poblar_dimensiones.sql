@@ -17,6 +17,22 @@ SELECT
     CONCAT(first_name, ' ', last_name) as full_name
 FROM BikeStores_Stage.sales.customers
 
+-- Productos: Se hace join con categories y brands
+SELECT
+    product_id,
+    product_name,
+    p.brand_id,
+    b.brand_name,
+    p.category_id,
+    c.category_name,
+    p.model_year,
+    p.list_price
+FROM BikeStores_Stage.production.products p
+INNER JOIN BikeStores_Stage.production.brands b on b.brand_id = p.brand_id
+INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.category_id
+
+select * from BikeStores_Stage.production.products
+
 select * from Dim_Clientes
 
 /* Este script inserta de una vez los datos a la tabla de Dim_fechas */
