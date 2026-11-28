@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0"?>
 <DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:ObjectName="Dey6.BikeStores_DW"
-  DTS:DTSID="{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}"
+  DTS:DTSID="{35050419-F271-4B2E-9C50-813E540DB485}"
   DTS:CreationName="OLEDB">
   <DTS:ObjectData>
     <DTS:ConnectionManager
       DTS:ConnectRetryCount="1"
       DTS:ConnectRetryInterval="5"
-      DTS:ConnectionString="Data Source=Dey6;Initial Catalog=BikeStores_DW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Bikestores Integration Services Project-{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}Dey6.BikeStores_DW;Auto Translate=False;" />
+      DTS:ConnectionString="Data Source=Dey6;Initial Catalog=BikeStores_DW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Bikestores Integration Services Project-{35050419-F271-4B2E-9C50-813E540DB485}Dey6.BikeStores_DW;Auto Translate=False;" />
   </DTS:ObjectData>
 </DTS:ConnectionManager>

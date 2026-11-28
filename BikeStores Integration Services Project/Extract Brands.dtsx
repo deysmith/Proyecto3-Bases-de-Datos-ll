@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Brands"
   DTS:PackageType="5"
-  DTS:VersionBuild="6"
-  DTS:VersionGUID="{536BF73D-A7A9-4BFF-9B37-9CA7AD6A5487}">
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{392231EE-0389-4EB8-861C-298E9C5AF097}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -30,7 +30,7 @@
       <DTS:Variables />
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
-          SQLTask:Connection="{583B1BDB-2E18-40C7-B5D6-B29906D86477}"
+          SQLTask:Connection="{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}"
           SQLTask:SqlStatementSource="CREATE TABLE production.brands (&#xA;&#x9;brand_id INT,&#xA;&#x9;brand_name VARCHAR (255) NOT NULL&#xA;);" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
@@ -107,7 +107,7 @@
               <connections>
                 <connection
                   refId="Package\Data Flow Task\Copiar datos.Connections[OleDbConnection]"
-                  connectionManagerID="{583B1BDB-2E18-40C7-B5D6-B29906D86477}:external"
+                  connectionManagerID="{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_Stage]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -226,7 +226,7 @@
               <connections>
                 <connection
                   refId="Package\Data Flow Task\Extraer datos.Connections[OleDbConnection]"
-                  connectionManagerID="{6A807848-3DDF-4D83-B138-A77A0C9A6AC6}:external"
+                  connectionManagerID="{2B3F51B9-32BC-4A62-8FE3-06379F450FB7}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -329,7 +329,7 @@
       <DTS:Variables />
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
-          SQLTask:Connection="{583B1BDB-2E18-40C7-B5D6-B29906D86477}"
+          SQLTask:Connection="{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}"
           SQLTask:SqlStatementSource="DROP TABLE IF EXISTS production.brands" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>

@@ -43,7 +43,9 @@ CREATE TABLE sales.customers (
 
 CREATE TABLE sales.stores (
 	store_id INT,
-	store_name VARCHAR (255) NOT NULL
+	store_name VARCHAR (255) NOT NULL,
+	city VARCHAR (255) NULL,
+    state VARCHAR (10) NULL,
 );
 
 CREATE TABLE sales.staffs (

@@ -1,3 +1,25 @@
+USE BikeStores_DW;
+
+/*
+    Estos son los scrpits utilizados para poblar algunas dimensiones. Los inserts no se hacen directamente,
+    estos son los que se usan en el OLE DB Source Editor en Visual StudioNo están el todas, porque hay algunas 
+    que se hacen directamente en el Visual Studio
+*/
+-- Empleados: Concatenar el nombre y apellido
+SELECT 
+    staff_id,
+    CONCAT(first_name, ' ', last_name) as full_name
+FROM BikeStores_Stage.sales.staffs
+
+-- Clientes: Concatenar el nombre y apellido
+SELECT
+    customer_id,
+    CONCAT(first_name, ' ', last_name) as full_name
+FROM BikeStores_Stage.sales.customers
+
+select * from Dim_Clientes
+
+/* Este script inserta de una vez los datos a la tabla de Dim_fechas */
 SET LANGUAGE Spanish;
 GO
 
