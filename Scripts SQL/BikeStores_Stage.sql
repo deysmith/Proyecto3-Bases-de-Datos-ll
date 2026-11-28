@@ -43,9 +43,7 @@ CREATE TABLE sales.customers (
 
 CREATE TABLE sales.stores (
 	store_id INT,
-	store_name VARCHAR (255) NOT NULL,
-	city VARCHAR (255),
-	state VARCHAR (10),
+	store_name VARCHAR (255) NOT NULL
 );
 
 CREATE TABLE sales.staffs (
@@ -54,7 +52,6 @@ CREATE TABLE sales.staffs (
 	last_name VARCHAR (50) NOT NULL,
 	active tinyint NOT NULL,
 	store_id INT NOT NULL,
-	manager_id INT,
 );
 
 CREATE TABLE sales.orders (
@@ -90,3 +87,43 @@ SELECT
 	'ordenes' as 'Tabla',
 	(SELECT COUNT(*) FROM BikeStores.sales.orders) as 'Origen',
 	(SELECT COUNT(*) FROM BikeStores_Stage.sales.orders) as 'Stage'
+UNION ALL
+SELECT
+	'marcas' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.production.brands) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.production.brands)as 'Stage'
+UNION ALL
+SELECT
+	'categorias' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.production.categories) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.production.categories)as 'Stage'
+UNION ALL
+SELECT
+	'productos' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.production.products) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.production.products)as 'Stage'
+UNION ALL
+SELECT
+	'tiendas' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.sales.stores) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.sales.stores) as 'Stage'
+UNION ALL
+SELECT
+	'stocks' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.production.stocks) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.production.stocks)as 'Stage'
+UNION ALL
+SELECT
+	'clientes' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.sales.customers) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.sales.customers) as 'Stage'
+UNION ALL
+SELECT
+	'items' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.sales.order_items) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.sales.order_items) as 'Stage'
+UNION ALL
+SELECT
+	'staff' as 'Tabla',
+	(SELECT COUNT(*) FROM BikeStores.sales.staffs) as 'Origen',
+	(SELECT COUNT(*) FROM BikeStores_Stage.sales.staffs) as 'Stage'
