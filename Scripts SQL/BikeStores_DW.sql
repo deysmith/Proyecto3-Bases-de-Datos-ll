@@ -24,11 +24,13 @@ CREATE TABLE Dim_Productos (
     CONSTRAINT PK_Productos PRIMARY KEY (product_key)
 );
 
--- SCD1
+-- SCD2
 CREATE TABLE Dim_Ordenes (
     order_key INT IDENTITY(1,1) NOT NULL,
     order_id INT NOT NULL,
     order_status TINYINT NOT NULL,
+    start_date DATETIME NOT NULL,
+    end_date DATETIME NULL,
     CONSTRAINT PK_Ordenes PRIMARY KEY (order_key)
 );
 
@@ -36,21 +38,18 @@ CREATE TABLE Dim_Ordenes (
 CREATE TABLE Dim_Sucursales (
     store_key INT IDENTITY(1,1) NOT NULL,
     store_id INT NOT NULL,
-    store_name VARCHAR (255) NOT NULL,
-    city VARCHAR (255) NULL,
-    state VARCHAR (10) NULL,
-    CONSTRAINT PK_Sucursales PRIMARY KEY (store_key)
+    store_name VARCHAR(255) NOT NULL,
+    city VARCHAR(255) NULL,
+    state VARCHAR(10) NULL,
+    CONSTRAINT PK_Sucursales PRIMARY KEY (store_key),
+    CONSTRAINT UQ_Sucursales_ID UNIQUE (store_id)
 );
 
--- SCD2
+-- SCD1
 CREATE TABLE Dim_Clientes (
     customer_key INT IDENTITY(1,1) NOT NULL,
     customer_id INT NOT NULL,
-    full_name VARCHAR (255) NOT NULL,
-    city VARCHAR (50) NULL,
-    state VARCHAR (25) NULL,
-    start_date DATE NOT NULL,
-    end_date DATE NULL,
+    full_name VARCHAR (510) NOT NULL,
     CONSTRAINT PK_Clientes PRIMARY KEY (customer_key)
 );
 
@@ -58,7 +57,7 @@ CREATE TABLE Dim_Clientes (
 CREATE TABLE Dim_Empleados (
     staff_key INT IDENTITY(1,1) NOT NULL,
     staff_id  INT NOT NULL,
-    full_name VARCHAR (255) NOT NULL,
+    full_name VARCHAR (510) NOT NULL,
     CONSTRAINT PK_Empleados PRIMARY KEY (staff_key)
 );
 

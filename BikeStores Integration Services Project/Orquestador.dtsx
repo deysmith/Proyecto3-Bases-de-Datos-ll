@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="3"
-  DTS:VersionGUID="{5594063B-96BD-47B0-8DB8-FA5395D49E53}">
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{79FBFBF3-84DC-4997-9B87-2E93E11D2666}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -164,13 +164,13 @@
           </DTS:ObjectData>
         </DTS:Executable>
         <DTS:Executable
-          DTS:refId="Package\Extraer\Store"
+          DTS:refId="Package\Extraer\Stores"
           DTS:CreationName="Microsoft.ExecutePackageTask"
           DTS:Description="Execute Package Task"
           DTS:DTSID="{7BB3DBB9-41A5-416A-8133-1FEFDE74DCB8}"
           DTS:ExecutableType="Microsoft.ExecutePackageTask"
           DTS:LocaleID="-1"
-          DTS:ObjectName="Store"
+          DTS:ObjectName="Stores"
           DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
           <DTS:Variables />
           <DTS:ObjectData>
@@ -245,7 +245,7 @@
           DTS:From="Package\Extraer\Stocks"
           DTS:LogicalAnd="True"
           DTS:ObjectName="Restricción 7"
-          DTS:To="Package\Extraer\Store" />
+          DTS:To="Package\Extraer\Stores" />
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
   </DTS:Executables>
@@ -275,12 +275,12 @@
           TopLeft="25.9999999999999,158.416666666667" />
         <NodeLayout
           Size="191,42"
-          Id="Package\Extraer\Orders"
-          TopLeft="25.9999999999999,232.125" />
-        <NodeLayout
-          Size="191,42"
           Id="Package\Extraer\Order Items"
           TopLeft="25.9999999999999,305.833333333333" />
+        <NodeLayout
+          Size="191,42"
+          Id="Package\Extraer\Orders"
+          TopLeft="25.9999999999999,232.125" />
         <NodeLayout
           Size="191,42"
           Id="Package\Extraer\Products"
@@ -295,7 +295,7 @@
           TopLeft="25.9999999999999,526.958333333333" />
         <NodeLayout
           Size="191,42"
-          Id="Package\Extraer\Store"
+          Id="Package\Extraer\Stores"
           TopLeft="25.9999999999999,600.666666666667" />
         <EdgeLayout
           Id="Package\Extraer.PrecedenceConstraints[Restricción]"
@@ -476,10 +476,10 @@
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="452,710"
-          Size="452,753"
+          PanelSize="272,690"
+          Size="272,733"
           Id="Package\Extraer"
-          TopLeft="78.333333333333,25.0000000000001" />
+          TopLeft="74.333333333333,21.0000000000001" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
