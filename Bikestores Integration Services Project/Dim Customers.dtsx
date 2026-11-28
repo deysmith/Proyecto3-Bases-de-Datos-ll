@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{394DD1C2-B3EF-414F-846D-DD8EBD741E8D}">
+  DTS:VersionBuild="6"
+  DTS:VersionGUID="{E5AC4681-F4A0-48A6-BEA8-7685FA495791}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -90,7 +90,7 @@
               <connections>
                 <connection
                   refId="Package\Data Flow Task\Insertar destino.Connections[OleDbConnection]"
-                  connectionManagerID="{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}:external"
+                  connectionManagerID="{35050419-F271-4B2E-9C50-813E540DB485}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_DW]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -189,7 +189,7 @@
               <connections>
                 <connection
                   refId="Package\Data Flow Task\OLE DB Command.Connections[OleDbConnection]"
-                  connectionManagerID="{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}:external"
+                  connectionManagerID="{35050419-F271-4B2E-9C50-813E540DB485}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_DW]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -305,7 +305,7 @@
               <connections>
                 <connection
                   refId="Package\Data Flow Task\OLE DB Command 1.Connections[OleDbConnection]"
-                  connectionManagerID="{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}:external"
+                  connectionManagerID="{35050419-F271-4B2E-9C50-813E540DB485}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_DW]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -448,7 +448,7 @@ FROM BikeStores_Stage.sales.customers</property>
               <connections>
                 <connection
                   refId="Package\Data Flow Task\OLE DB Source.Connections[OleDbConnection]"
-                  connectionManagerID="{583B1BDB-2E18-40C7-B5D6-B29906D86477}:external"
+                  connectionManagerID="{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_Stage]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
@@ -577,7 +577,7 @@ FROM BikeStores_Stage.sales.customers</property>
               <connections>
                 <connection
                   refId="Package\Data Flow Task\Slowly Changing Dimension.Connections[LookupConnection]"
-                  connectionManagerID="{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}:external"
+                  connectionManagerID="{35050419-F271-4B2E-9C50-813E540DB485}:external"
                   connectionManagerRefId="Project.ConnectionManagers[Dey6.BikeStores_DW]"
                   description="Defines the connection to use for lookups in the dimension table"
                   name="LookupConnection" />
@@ -882,7 +882,7 @@ FROM BikeStores_Stage.sales.customers</property>
         <Value
           type="q2:string">&lt;?xml version="1.0" encoding="utf-16"?&gt;
 &lt;SCDWizardMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
-  &lt;ConnectionID&gt;{02EE8F6A-4870-4B9B-A47D-6D99EFEB548C}&lt;/ConnectionID&gt;
+  &lt;ConnectionID&gt;{35050419-F271-4B2E-9C50-813E540DB485}&lt;/ConnectionID&gt;
   &lt;TableName&gt;[dbo].[Dim_Clientes]&lt;/TableName&gt;
   &lt;InputToColumnsCollection&gt;
     &lt;InputColumnToDBColumn&gt;
