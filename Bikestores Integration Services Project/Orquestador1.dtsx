@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="8"
-  DTS:VersionGUID="{B0251B4C-F980-4E40-AF3E-3B839B26C958}">
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{B040B1B2-5728-43A1-A2E6-78ACD6857D04}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -249,6 +249,23 @@
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\Fact Ventas"
+      DTS:CreationName="Microsoft.ExecutePackageTask"
+      DTS:Description="Execute Package Task"
+      DTS:DTSID="{5E7A12CA-DC39-4032-B7E4-1371727EC79A}"
+      DTS:ExecutableType="Microsoft.ExecutePackageTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Fact Ventas"
+      DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <ExecutePackageTask>
+          <UseProjectReference>True</UseProjectReference>
+          <PackageName>Fact Ventas.dtsx</PackageName>
+        </ExecutePackageTask>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\Transformar"
       DTS:CreationName="STOCK:SEQUENCE"
       DTS:Description="Contenedor de secuencias"
@@ -389,6 +406,14 @@
       DTS:LogicalAnd="True"
       DTS:ObjectName="Restricción"
       DTS:To="Package\Transformar" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{A97296C2-9300-474B-89DB-7DE886FCB8B5}"
+      DTS:From="Package\Transformar"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 1"
+      DTS:To="Package\Fact Ventas" />
   </DTS:PrecedenceConstraints>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
@@ -403,39 +428,39 @@
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Brands"
           TopLeft="25.9999999999999,11" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Categories"
           TopLeft="25.9999999999999,84.7083333333333" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Customers"
           TopLeft="25.9999999999999,158.416666666667" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Order Items"
           TopLeft="25.9999999999999,305.833333333333" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Orders"
           TopLeft="25.9999999999999,232.125" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Products"
           TopLeft="25.9999999999999,379.541666666667" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Staffs"
           TopLeft="25.9999999999999,453.25" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Stocks"
           TopLeft="25.9999999999999,526.958333333333" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Extraer\Stores"
           TopLeft="25.9999999999999,600.666666666667" />
         <EdgeLayout
@@ -617,28 +642,28 @@
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="272,690"
-          Size="272,733"
+          PanelSize="272,689.6"
+          Size="272,732.8"
           Id="Package\Extraer"
           TopLeft="74.333333333333,21.0000000000001" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Transformar\Customers"
           TopLeft="26,98.75" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Transformar\Orders"
           TopLeft="26,177.75" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Transformar\Products"
           TopLeft="26,19.75" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Transformar\Staffs"
           TopLeft="26,256.75" />
         <NodeLayout
-          Size="191,42"
+          Size="191.2,41.6"
           Id="Package\Transformar\Stores"
           TopLeft="26,342.75" />
         <EdgeLayout
@@ -733,7 +758,7 @@
           HeaderHeight="43"
           IsExpanded="True"
           PanelSize="244,440"
-          Size="244,483"
+          Size="244,483.2"
           Id="Package\Transformar"
           TopLeft="418,20" />
         <EdgeLayout
@@ -762,6 +787,32 @@
                     Point3="39.8333333333335,-126" />
                   <mssgle:LineSegment
                     End="64.166666666667,-126" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="133.6,41.6"
+          Id="Package\Fact Ventas"
+          TopLeft="736.666626416976,240.933331657913" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 1]"
+          TopLeft="662,261.666665828957">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="74.6666264169764,0"
+              Start="0,0"
+              End="67.1666264169764,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="67.1666264169764,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>

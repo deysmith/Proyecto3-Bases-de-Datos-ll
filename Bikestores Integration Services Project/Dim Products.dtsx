@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="2"
-  DTS:VersionGUID="{12FD0DCC-DE60-4D6B-9A72-CC39BE9B089A}">
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{4C9E3E79-A273-4E50-BCC1-06325A107EAF}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -56,7 +56,7 @@
                   <outputColumns>
                     <outputColumn
                       refId="Package\Data Flow Task\Derived Column.Outputs[Derived Column Output].Columns[end_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       description="end_date"
                       errorOrTruncationOperation="Computation"
                       errorRowDisposition="FailComponent"
@@ -68,13 +68,13 @@
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Expression"
-                          name="Expression">(DT_DBTIMESTAMP)(@[System::ContainerStartTime])</property>
+                          name="Expression">(DT_DBDATE)(@[System::ContainerStartTime])</property>
                         <property
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Friendly Expression"
                           expressionType="Notify"
-                          name="FriendlyExpression">(DT_DBTIMESTAMP)(@[System::ContainerStartTime])</property>
+                          name="FriendlyExpression">(DT_DBDATE)(@[System::ContainerStartTime])</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -130,7 +130,7 @@
                   <outputColumns>
                     <outputColumn
                       refId="Package\Data Flow Task\Derived Column 1.Outputs[Derived Column Output].Columns[start_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       description="start_date"
                       errorOrTruncationOperation="Computation"
                       errorRowDisposition="FailComponent"
@@ -142,13 +142,13 @@
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Expression"
-                          name="Expression">(DT_DBTIMESTAMP)(@[System::ContainerStartTime])</property>
+                          name="Expression">(DT_DBDATE)(@[System::ContainerStartTime])</property>
                         <property
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Friendly Expression"
                           expressionType="Notify"
-                          name="FriendlyExpression">(DT_DBTIMESTAMP)(@[System::ContainerStartTime])</property>
+                          name="FriendlyExpression">(DT_DBDATE)(@[System::ContainerStartTime])</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -309,7 +309,7 @@
                       lineageId="Package\Data Flow Task\Union All.Outputs[Union All Output 1].Columns[list_price]" />
                     <inputColumn
                       refId="Package\Data Flow Task\Insertar destino.Inputs[OLE DB Destination Input].Columns[start_date]"
-                      cachedDataType="dbTimeStamp"
+                      cachedDataType="dbDate"
                       cachedName="start_date"
                       externalMetadataColumnId="Package\Data Flow Task\Insertar destino.Inputs[OLE DB Destination Input].ExternalColumns[start_date]"
                       lineageId="Package\Data Flow Task\Derived Column 1.Outputs[Derived Column Output].Columns[start_date]" />
@@ -362,11 +362,11 @@
                       scale="2" />
                     <externalMetadataColumn
                       refId="Package\Data Flow Task\Insertar destino.Inputs[OLE DB Destination Input].ExternalColumns[start_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       name="start_date" />
                     <externalMetadataColumn
                       refId="Package\Data Flow Task\Insertar destino.Inputs[OLE DB Destination Input].ExternalColumns[end_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       name="end_date" />
                   </externalMetadataColumns>
                 </input>
@@ -444,7 +444,7 @@
                       lineageId="Package\Data Flow Task\OLE DB Source.Outputs[OLE DB Source Output].Columns[product_id]" />
                     <inputColumn
                       refId="Package\Data Flow Task\OLE DB Command.Inputs[OLE DB Command Input].Columns[end_date]"
-                      cachedDataType="dbTimeStamp"
+                      cachedDataType="dbDate"
                       cachedName="end_date"
                       externalMetadataColumnId="Package\Data Flow Task\OLE DB Command.Inputs[OLE DB Command Input].ExternalColumns[Param_0]"
                       lineageId="Package\Data Flow Task\Derived Column.Outputs[Derived Column Output].Columns[end_date]" />
@@ -453,7 +453,7 @@
                     isUsed="True">
                     <externalMetadataColumn
                       refId="Package\Data Flow Task\OLE DB Command.Inputs[OLE DB Command Input].ExternalColumns[Param_0]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       name="Param_0">
                       <properties>
                         <property
@@ -1431,11 +1431,11 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
                       name="product_name" />
                     <externalMetadataColumn
                       refId="Package\Data Flow Task\Slowly Changing Dimension.Inputs[Slowly Changing Dimension Input].ExternalColumns[start_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       name="start_date" />
                     <externalMetadataColumn
                       refId="Package\Data Flow Task\Slowly Changing Dimension.Inputs[Slowly Changing Dimension Input].ExternalColumns[end_date]"
-                      dataType="dbTimeStamp"
+                      dataType="dbDate"
                       name="end_date" />
                   </externalMetadataColumns>
                 </input>
@@ -1869,7 +1869,7 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
         <NodeLayout
-          Size="155,42"
+          Size="155.2,41.6"
           Id="Package\Data Flow Task"
           TopLeft="89,38" />
       </GraphLayout>
@@ -1881,27 +1881,27 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="157,42"
+          Size="156.8,41.6"
           Id="Package\Data Flow Task\OLE DB Source"
-          TopLeft="161.5,5.5" />
+          TopLeft="155.7,5.49999999999995" />
         <NodeLayout
-          Size="216,42"
+          Size="216,41.6"
           Id="Package\Data Flow Task\Slowly Changing Dimension"
-          TopLeft="132,107.5" />
+          TopLeft="126.1,107.1" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
-          TopLeft="240,47.5">
+          TopLeft="234.1,47.1">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60"
+              EndConnector="0,59.9999999999999"
               Start="0,0"
-              End="0,52.5">
+              End="0,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5" />
+                    End="0,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1911,18 +1911,18 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="158,42"
+          Size="152.8,41.6"
           Id="Package\Data Flow Task\Derived Column"
-          TopLeft="21,209.5" />
+          TopLeft="20.7,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Historical Attribute Inserts Output]"
-          TopLeft="177.6,149.5">
+          TopLeft="171.7,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-77.6,60.0000000000001"
+              EndConnector="-74.6,60"
               Start="0,0"
-              End="-77.6,52.5000000000001">
+              End="-74.6,52.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
@@ -1933,36 +1933,36 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
                     Point2="0,17.8125"
                     Point3="-4,17.8125" />
                   <mssgle:LineSegment
-                    End="-73.6,17.8125" />
+                    End="-70.6,17.8125" />
                   <mssgle:CubicBezierSegment
-                    Point1="-73.6,17.8125"
-                    Point2="-77.6,17.8125"
-                    Point3="-77.6,21.8125" />
+                    Point1="-70.6,17.8125"
+                    Point2="-74.6,17.8125"
+                    Point3="-74.6,21.8125" />
                   <mssgle:LineSegment
-                    End="-77.6,52.5000000000001" />
+                    End="-74.6,52.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-113.85638671875,22.8125,150.1127734375,11.609375"
+              BoundingBox="-112.35638671875,22.8125,150.1127734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="173,42"
+          Size="167.2,41.6"
           Id="Package\Data Flow Task\OLE DB Command"
-          TopLeft="5.5,311.5" />
+          TopLeft="5.50000000000003,310.3" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Derived Column Output]"
-          TopLeft="100,251.5">
+          TopLeft="97.1,250.3">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-8,60"
+              EndConnector="-8,59.9999999999999"
               Start="0,0"
-              End="-8,52.5">
+              End="-8,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
@@ -1979,7 +1979,7 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
                     Point2="-8,30"
                     Point3="-8,34" />
                   <mssgle:LineSegment
-                    End="-8,52.5" />
+                    End="-8,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1989,71 +1989,71 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="123,42"
+          Size="120,41.6"
           Id="Package\Data Flow Task\Union All"
-          TopLeft="178.5,413.5" />
+          TopLeft="174.1,411.9" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[New Output]"
-          TopLeft="219.2,149.5">
+          TopLeft="213.3,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="39.9666666666666,264"
+              EndConnector="39.4666666666667,263.2"
               Start="0,0"
-              End="39.9666666666666,256.5">
+              End="39.4666666666667,255.7">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,138.507066070781" />
+                    End="0,138.023762376237" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,138.507066070781"
-                    Point2="0,142.507066070781"
-                    Point3="4,142.507066070781" />
+                    Point1="0,138.023762376237"
+                    Point2="0,142.023762376237"
+                    Point3="4,142.023762376237" />
                   <mssgle:LineSegment
-                    End="35.9666666666666,142.507066070781" />
+                    End="35.4666666666667,142.023762376237" />
                   <mssgle:CubicBezierSegment
-                    Point1="35.9666666666666,142.507066070781"
-                    Point2="39.9666666666666,142.507066070781"
-                    Point3="39.9666666666666,146.507066070781" />
+                    Point1="35.4666666666667,142.023762376237"
+                    Point2="39.4666666666667,142.023762376237"
+                    Point3="39.4666666666667,146.023762376237" />
                   <mssgle:LineSegment
-                    End="39.9666666666666,256.5" />
+                    End="39.4666666666667,255.7" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-7.10805338541668,147.507066070781,54.1827734375,11.43359375"
+              BoundingBox="-7.35805338541667,147.023762376237,54.1827734375,11.43359375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[OLE DB Command Output]"
-          TopLeft="92,353.5">
+          TopLeft="89.1,351.9">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="128.833333333333,59.9999999999999"
+              EndConnector="126.333333333333,59.9999999999998"
               Start="0,0"
-              End="128.833333333333,52.4999999999999">
+              End="126.333333333333,52.4999999999998">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,31.53772070626" />
+                    End="0,31.5263157894736" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,31.53772070626"
-                    Point2="0,35.53772070626"
-                    Point3="4,35.53772070626" />
+                    Point1="0,31.5263157894736"
+                    Point2="0,35.5263157894736"
+                    Point3="4,35.5263157894736" />
                   <mssgle:LineSegment
-                    End="124.833333333333,35.53772070626" />
+                    End="122.333333333333,35.5263157894736" />
                   <mssgle:CubicBezierSegment
-                    Point1="124.833333333333,35.53772070626"
-                    Point2="128.833333333333,35.53772070626"
-                    Point3="128.833333333333,39.53772070626" />
+                    Point1="122.333333333333,35.5263157894736"
+                    Point2="126.333333333333,35.5263157894736"
+                    Point3="126.333333333333,39.5263157894736" />
                   <mssgle:LineSegment
-                    End="128.833333333333,52.4999999999999" />
+                    End="126.333333333333,52.4999999999998" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -2063,23 +2063,23 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="167,42"
+          Size="161.6,41.6"
           Id="Package\Data Flow Task\Derived Column 1"
-          TopLeft="156.5,515.5" />
+          TopLeft="153.3,513.5" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Union All Output 1]"
-          TopLeft="240,455.5">
+          TopLeft="234.1,453.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60"
+              EndConnector="0,59.9999999999999"
               Start="0,0"
-              End="0,52.5">
+              End="0,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5" />
+                    End="0,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -2089,23 +2089,23 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="155,42"
+          Size="150.4,41.6"
           Id="Package\Data Flow Task\Insertar destino"
-          TopLeft="162.5,617.5" />
+          TopLeft="158.9,615.099999999999" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Derived Column Output1]"
-          TopLeft="240,557.5">
+          TopLeft="234.1,555.1">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60"
+              EndConnector="0,59.9999999999999"
               Start="0,0"
-              End="0,52.5">
+              End="0,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5" />
+                    End="0,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -2115,58 +2115,58 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="182,42"
+          Size="176,41.6"
           Id="Package\Data Flow Task\OLE DB Command 1"
-          TopLeft="301,209.5" />
+          TopLeft="295.1,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Inferred Member Updates Output]"
-          TopLeft="260.8,149.5">
+          TopLeft="254.9,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="131.2,60"
+              EndConnector="128.2,59.9999999999999"
               Start="0,0"
-              End="131.2,52.5">
+              End="128.2,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,22.8032786885246" />
+                    End="0,22.8032786885245" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,22.8032786885246"
-                    Point2="0,26.8032786885246"
-                    Point3="4,26.8032786885246" />
+                    Point1="0,22.8032786885245"
+                    Point2="0,26.8032786885245"
+                    Point3="4,26.8032786885245" />
                   <mssgle:LineSegment
-                    End="127.2,26.8032786885246" />
+                    End="124.2,26.8032786885245" />
                   <mssgle:CubicBezierSegment
-                    Point1="127.2,26.8032786885246"
-                    Point2="131.2,26.8032786885246"
-                    Point3="131.2,30.8032786885246" />
+                    Point1="124.2,26.8032786885245"
+                    Point2="128.2,26.8032786885245"
+                    Point3="128.2,30.8032786885245" />
                   <mssgle:LineSegment
-                    End="131.2,52.5" />
+                    End="128.2,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-8.80298828125001,31.8032786885246,148.8059765625,11.658203125"
+              BoundingBox="-10.30298828125,31.8032786885245,148.8059765625,11.658203125"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="182,42"
+          Size="176,41.6"
           Id="Package\Data Flow Task\OLE DB Command 2"
-          TopLeft="544,209.5" />
+          TopLeft="532.1,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Changing Attribute Updates Output]"
-          TopLeft="302.4,149.5">
+          TopLeft="296.5,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="332.6,60"
+              EndConnector="323.6,59.9999999999999"
               Start="0,0"
-              End="332.6,52.5">
+              End="323.6,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
@@ -2177,20 +2177,20 @@ INNER JOIN BikeStores_Stage.production.categories c on c.category_id = p.categor
                     Point2="0,17.8125"
                     Point3="4,17.8125" />
                   <mssgle:LineSegment
-                    End="328.6,17.8125" />
+                    End="319.6,17.8125" />
                   <mssgle:CubicBezierSegment
-                    Point1="328.6,17.8125"
-                    Point2="332.6,17.8125"
-                    Point3="332.6,21.8125" />
+                    Point1="319.6,17.8125"
+                    Point2="323.6,17.8125"
+                    Point3="323.6,21.8125" />
                   <mssgle:LineSegment
-                    End="332.6,52.5" />
+                    End="323.6,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="87.76609375,22.8125,157.0678125,11.6630859375"
+              BoundingBox="83.26609375,22.8125,157.0678125,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>

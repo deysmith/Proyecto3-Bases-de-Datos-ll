@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Stocks"
   DTS:PackageType="5"
-  DTS:VersionBuild="9"
-  DTS:VersionGUID="{E97CE17D-4ED8-40D4-A28C-0B92AB1C9426}">
+  DTS:VersionBuild="12"
+  DTS:VersionGUID="{CDEBF5F0-6E71-4E24-99E9-B6F187E6D45D}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -126,6 +126,18 @@
                       cachedName="store_id"
                       externalMetadataColumnId="Package\Data Flow Task\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[store_id]"
                       lineageId="Package\Data Flow Task\Extraer datos.Outputs[OLE DB Source Output].Columns[store_id]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\Copiar datos.Inputs[OLE DB Destination Input].Columns[product_id]"
+                      cachedDataType="i4"
+                      cachedName="product_id"
+                      externalMetadataColumnId="Package\Data Flow Task\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[product_id]"
+                      lineageId="Package\Data Flow Task\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\Copiar datos.Inputs[OLE DB Destination Input].Columns[quantity]"
+                      cachedDataType="i4"
+                      cachedName="quantity"
+                      externalMetadataColumnId="Package\Data Flow Task\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[quantity]"
+                      lineageId="Package\Data Flow Task\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
@@ -371,15 +383,15 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="176,42"
+          Size="176,41.6"
           Id="Package\Crear tabla"
           TopLeft="5.50000000000001,107.5" />
         <NodeLayout
-          Size="176,42"
+          Size="176,41.6"
           Id="Package\Data Flow Task"
           TopLeft="5.50000000000001,209.5" />
         <NodeLayout
-          Size="176,42"
+          Size="176,41.6"
           Id="Package\Drop Table"
           TopLeft="5.50000000000001,5.5" />
         <EdgeLayout
@@ -435,11 +447,11 @@
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="144,42"
+          Size="144,41.6"
           Id="Package\Data Flow Task\Extraer datos"
           TopLeft="5.50000000000001,5.5" />
         <NodeLayout
-          Size="141,42"
+          Size="140.8,41.6"
           Id="Package\Data Flow Task\Copiar datos"
           TopLeft="7.00000000000001,107.5" />
         <EdgeLayout
