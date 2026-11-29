@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Staffs"
   DTS:PackageType="5"
-  DTS:VersionBuild="11"
-  DTS:VersionGUID="{4C7F8EA7-2792-4CDE-908B-B9DCAF4C21EC}">
+  DTS:VersionBuild="12"
+  DTS:VersionGUID="{8270C835-9E0F-4F9B-8C13-0DCD923A3286}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -475,15 +475,15 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="155,42"
+          Size="155.2,41.6"
           Id="Package\Crear tabla"
           TopLeft="5.50000000000001,107.5" />
         <NodeLayout
-          Size="155,42"
+          Size="155.2,41.6"
           Id="Package\Data Flow Task"
           TopLeft="5.50000000000001,209.5" />
         <NodeLayout
-          Size="155,42"
+          Size="155.2,41.6"
           Id="Package\Drop Table"
           TopLeft="5.50000000000001,5.5" />
         <EdgeLayout
@@ -539,11 +539,11 @@
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="141,42"
+          Size="140.8,41.6"
           Id="Package\Data Flow Task\Copiar datos"
           TopLeft="7.00000000000001,107.5" />
         <NodeLayout
-          Size="144,42"
+          Size="144,41.6"
           Id="Package\Data Flow Task\Extraer datos"
           TopLeft="5.50000000000001,5.5" />
         <EdgeLayout

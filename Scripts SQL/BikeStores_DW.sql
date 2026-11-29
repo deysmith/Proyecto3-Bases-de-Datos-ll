@@ -93,6 +93,7 @@ CREATE TABLE Fact_Ventas (
     discount_amount DECIMAL(18,2) NOT NULL,
     total_amount DECIMAL(18,2) NOT NULL,
     CONSTRAINT PK_Ventas PRIMARY KEY (sale_key),
+    CONSTRAINT UQ_Ventas_OrderItem UNIQUE (order_id, item_id),
     CONSTRAINT FK_Ventas_Ordenes FOREIGN KEY (order_key) REFERENCES Dim_Ordenes(order_key),
     CONSTRAINT FK_Ventas_Clientes FOREIGN KEY (customer_key) REFERENCES Dim_Clientes(customer_key),
     CONSTRAINT FK_Ventas_Productos FOREIGN KEY (product_key) REFERENCES Dim_Productos(product_key),
@@ -100,7 +101,7 @@ CREATE TABLE Fact_Ventas (
     CONSTRAINT FK_Ventas_Empleados FOREIGN KEY (staff_key) REFERENCES Dim_Empleados(staff_key),
     CONSTRAINT FK_Ventas_FechaOrden FOREIGN KEY (order_date_key) REFERENCES Dim_Fecha(date_key),
     CONSTRAINT FK_Ventas_FechaReq FOREIGN KEY (required_date_key) REFERENCES Dim_Fecha(date_key),
-    CONSTRAINT FK_Ventas_FechaEnvio FOREIGN KEY (shipped_date_key) REFERENCES Dim_Fecha(date_key),
+    CONSTRAINT FK_Ventas_FechaEnvio FOREIGN KEY (shipped_date_key) REFERENCES Dim_Fecha(date_key)
 );
 GO
 
