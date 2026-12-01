@@ -49,7 +49,7 @@ CREATE TABLE Dim_Sucursales (
 CREATE TABLE Dim_Clientes (
     customer_key INT IDENTITY(1,1) NOT NULL,
     customer_id INT NOT NULL,
-    full_name VARCHAR (510) NOT NULL,
+    full_name VARCHAR (511) NOT NULL,
     CONSTRAINT PK_Clientes PRIMARY KEY (customer_key)
 );
 
@@ -105,15 +105,16 @@ CREATE TABLE Fact_Ventas (
 );
 GO
 
-CREATE TABLE Fact_Inventario (
+CREATE TABLE dbo.Fact_Inventario (
     inventory_key BIGINT IDENTITY(1,1) NOT NULL,
     product_key INT NOT NULL,
     store_key INT NOT NULL,
     date_key INT NOT NULL,
     quantity INT NOT NULL,
     CONSTRAINT PK_Inventario PRIMARY KEY (inventory_key),
-    CONSTRAINT FK_Inventario_Productos FOREIGN KEY (product_key) REFERENCES Dim_Productos(product_key),
-    CONSTRAINT FK_Inventario_Sucursales FOREIGN KEY (store_key) REFERENCES Dim_Sucursales(store_key),
-    CONSTRAINT FK_Inventario_Fecha FOREIGN KEY (date_key) REFERENCES Dim_Fecha(date_key),
+    CONSTRAINT UQ_Inventario UNIQUE (product_key, store_key, date_key),
+    CONSTRAINT FK_Inventario_Productos FOREIGN KEY (product_key) REFERENCES dbo.Dim_Productos(product_key),
+    CONSTRAINT FK_Inventario_Sucursales FOREIGN KEY (store_key) REFERENCES dbo.Dim_Sucursales(store_key),
+    CONSTRAINT FK_Inventario_Fecha FOREIGN KEY (date_key) REFERENCES dbo.Dim_Fecha(date_key),
 );
 GO

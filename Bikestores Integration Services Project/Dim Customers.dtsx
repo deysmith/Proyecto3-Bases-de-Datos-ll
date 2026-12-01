@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="8"
-  DTS:VersionGUID="{2DFDB2FF-679D-4F72-A826-C2E3F129AE83}">
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{CD9E7D1F-71F1-4AC5-BF13-EF3FCECA0D9A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -132,7 +132,7 @@
                       refId="Package\Data Flow Task\Insertar destino.Inputs[OLE DB Destination Input].ExternalColumns[full_name]"
                       codePage="1252"
                       dataType="str"
-                      length="510"
+                      length="511"
                       name="full_name" />
                   </externalMetadataColumns>
                 </input>
@@ -223,7 +223,7 @@
                       refId="Package\Data Flow Task\OLE DB Command.Inputs[OLE DB Command Input].ExternalColumns[Param_0]"
                       codePage="1252"
                       dataType="str"
-                      length="510"
+                      length="511"
                       name="Param_0">
                       <properties>
                         <property
@@ -339,7 +339,7 @@
                       refId="Package\Data Flow Task\OLE DB Command 1.Inputs[OLE DB Command Input].ExternalColumns[Param_0]"
                       codePage="1252"
                       dataType="str"
-                      length="510"
+                      length="511"
                       name="Param_0">
                       <properties>
                         <property
@@ -626,7 +626,7 @@ FROM BikeStores_Stage.sales.customers</property>
                       refId="Package\Data Flow Task\Slowly Changing Dimension.Inputs[Slowly Changing Dimension Input].ExternalColumns[full_name]"
                       codePage="1252"
                       dataType="str"
-                      length="510"
+                      length="511"
                       name="full_name" />
                   </externalMetadataColumns>
                 </input>
@@ -736,14 +736,14 @@ FROM BikeStores_Stage.sales.customers</property>
         <NodeLayout
           Size="216,41.6"
           Id="Package\Data Flow Task\Slowly Changing Dimension"
-          TopLeft="191.7,107.1" />
+          TopLeft="192.9,107.1" />
         <NodeLayout
           Size="156.8,41.6"
           Id="Package\Data Flow Task\OLE DB Source"
-          TopLeft="221.3,5.49999999999984" />
+          TopLeft="222.5,5.49999999999984" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
-          TopLeft="299.7,47.0999999999998">
+          TopLeft="300.9,47.0999999999998">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -764,12 +764,12 @@ FROM BikeStores_Stage.sales.customers</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="150.4,41.6"
+          Size="152.8,41.6"
           Id="Package\Data Flow Task\Insertar destino"
-          TopLeft="5.5000000000001,208.7" />
+          TopLeft="5.50000000000003,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[New Output]"
-          TopLeft="247.7,148.7">
+          TopLeft="248.9,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -804,12 +804,12 @@ FROM BikeStores_Stage.sales.customers</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="167.2,41.6"
+          Size="164.8,41.6"
           Id="Package\Data Flow Task\OLE DB Command"
-          TopLeft="216.1,208.7" />
+          TopLeft="218.5,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Inferred Member Updates Output]"
-          TopLeft="299.7,148.7">
+          TopLeft="300.9,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -832,18 +832,18 @@ FROM BikeStores_Stage.sales.customers</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="176,41.6"
+          Size="174.4,41.6"
           Id="Package\Data Flow Task\OLE DB Command 1"
           TopLeft="443.7,208.7" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Changing Attribute Updates Output]"
-          TopLeft="351.7,148.7">
+          TopLeft="352.9,148.7">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="180,60"
+              EndConnector="178,60"
               Start="0,0"
-              End="180,52.5">
+              End="178,52.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
@@ -854,20 +854,20 @@ FROM BikeStores_Stage.sales.customers</property>
                     Point2="0,20.4878048780488"
                     Point3="4,20.4878048780488" />
                   <mssgle:LineSegment
-                    End="176,20.4878048780488" />
+                    End="174,20.4878048780488" />
                   <mssgle:CubicBezierSegment
-                    Point1="176,20.4878048780488"
-                    Point2="180,20.4878048780488"
-                    Point3="180,24.4878048780488" />
+                    Point1="174,20.4878048780488"
+                    Point2="178,20.4878048780488"
+                    Point3="178,24.4878048780488" />
                   <mssgle:LineSegment
-                    End="180,52.5" />
+                    End="178,52.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="11.46609375,25.4878048780488,157.0678125,11.6630859375"
+              BoundingBox="10.46609375,25.4878048780488,157.0678125,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -923,19 +923,6 @@ FROM BikeStores_Stage.sales.customers</property>
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Data Flow Task\Insertar destino">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>

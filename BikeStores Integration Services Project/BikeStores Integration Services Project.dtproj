@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">DEY6</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFEeDpBaPsUqY11a9H+bW3QAAAAACAAAAAAAQZgAAAAEAACAAAADDUwRwTXDPoYi6ecTiKV406+CZmaF3BnE1OMxiblTpBgAAAAAOgAAAAAIAACAAAADLIpnfE+KtfxtojwoaFbOKo9zo+emisbnh0dri2lPwsZAAAACGuTFhYgS9riqsWNaqG+ZLNvp75GtheyVhypRevAhapmudaPA00v9W0dJmdWmIvf93kvEexkWe7ZnnCcVYpJRwj1jfXBcHGB3Jec35x8LijIhVjqjBh496+Rm+h6U1pgkuPsUzZiQqaw99xtbEVmbwEFWYybx1POwyD/USxC6AefDfQpTZjJeOmBXO/EVPB7ZAAAAAd6BVJOe4Y+Zd3AZKiYgm9dRjdJOpAZxV2AKOG1JJgW1DgfeoMqxy8CeFM2Ctf0yYHUO0hg0a5jOpPhSHAZ0duw==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFEeDpBaPsUqY11a9H+bW3QAAAAACAAAAAAAQZgAAAAEAACAAAAA++fknahS2vn4sGrxkDmMMxYaAy4jp7gxTnChXRiRSOgAAAAAOgAAAAAIAACAAAACEFeYVdgTleUtJUQ/8zdZmBoPTcH2+6+9E6zfeCjbeLpAAAADrsKCHYNorH1edTMHL0HRp1PTbDmTyllqCwfq1xF9qa6bCMQuSz0oFQvInWb41QB4HgIn6cNiNQkOEc8Oq19lNzRh0KnZhvt4bxVnW9rVfLpQmEaq5rxolBERSZFMATmxcKTYlkr9HamoilegAdeBAwloko0Zv2JcemHQrJcI1gFY+qXDW4QDlRnU00RJqL1pAAAAAJFraQlgKB0nAYIDE+DVRG5MBu/DBV8QXQeo3lAjvmGc42cEWfFmxFVp3jhMhM1wFdieHrytIUbWIEj5hC5X4gQ==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -46,7 +46,7 @@
           <SSIS:Package SSIS:Name="Dim Orders.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Dim Products.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Fact Ventas.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="Orquestador1.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="Orquestador.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Fact Inventario.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
@@ -763,10 +763,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">29</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">31</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{D0060FD0-F2E8-43C0-BA6B-5E39AA4CAC72}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{A7A021F4-ABEE-4917-8E3A-AEF1B8921DFA}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -774,16 +774,16 @@
               </SSIS:Properties>
               <SSIS:Parameters />
             </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="Orquestador1.dtsx">
+            <SSIS:PackageMetaData SSIS:Name="Orquestador.dtsx">
               <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{B603CD6A-6460-4C98-A278-8E28A5DF63BD}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="ID">{61EEDAE3-450E-4F3E-A67A-0BF3CD938D72}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Orquestador</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">9</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">11</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{B040B1B2-5728-43A1-A2E6-78ACD6857D04}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{F7FA6D15-CFC1-4AAD-B7B0-9A688FD6E3C6}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -793,14 +793,14 @@
             </SSIS:PackageMetaData>
             <SSIS:PackageMetaData SSIS:Name="Fact Inventario.dtsx">
               <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{788B6CCD-C1EF-48DB-B820-F901ED1A3F08}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Fact Inventario</SSIS:Property>
+                <SSIS:Property SSIS:Name="ID">{45C58AEE-C41F-4626-AD5B-EA335790CD5B}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{E76099A7-FA87-4724-99A4-8304658E32A7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{E3FF2B71-F8DF-46A4-9CFD-7C371DDDC0CC}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>

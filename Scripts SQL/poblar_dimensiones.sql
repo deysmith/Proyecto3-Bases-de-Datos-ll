@@ -53,26 +53,34 @@ SELECT
     (oi.list_price * oi.quantity) * (1 - oi.discount) AS total_amount
 FROM BikeStores_Stage.sales.orders o
 INNER JOIN BikeStores_Stage.sales.order_items oi ON oi.order_id = o.order_id
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM BikeStores_DW.dbo.Fact_Ventas fv
+    WHERE fv.order_id = o.order_id AND fv.item_id = oi.item_id
+);
 
 /* Para Fact_Inventario */
 SELECT
     product_id,
     store_id,
     quantity
-FROM BikeStores_Stage.production.stocks
+FROM BikeStores_Stage.production.stocks;
 
-CREATE TABLE Fact_Inventario (
-    inventory_key BIGINT IDENTITY(1,1) NOT NULL,
-    product_key INT NOT NULL,
-    store_key INT NOT NULL,
-    date_key INT NOT NULL,
-    quantity INT NOT NULL,
-    CONSTRAINT PK_Inventario PRIMARY KEY (inventory_key),
-    CONSTRAINT FK_Inventario_Productos FOREIGN KEY (product_key) REFERENCES Dim_Productos(product_key),
-    CONSTRAINT FK_Inventario_Sucursales FOREIGN KEY (store_key) REFERENCES Dim_Sucursales(store_key),
-    CONSTRAINT FK_Inventario_Fecha FOREIGN KEY (date_key) REFERENCES Dim_Fecha(date_key),
-);
-GO
+SELECT
+    product_id,
+    product_key
+FROM dbo.Dim_Productos
+WHERE end_date IS NULL
+
+SELECT
+    product_key,
+    store_key
+FROM dbo.Fact_Inventario
+
+SELECT
+    date_key,
+    full_date
+FROM BikeStores_DW.dbo.Dim_Fecha
 
 /* Este script inserta de una vez los datos a la tabla de Dim_fechas */
 SET LANGUAGE Spanish;
@@ -125,5 +133,12 @@ FROM calendario
 OPTION (MAXRECURSION 0);
 GO
 
-^--SELECT * FROM Fact_Ventas
+--SELECT * FROM Fact_Ventas
 --truncate table Fact_Ventas
+
+SELECT
+    COUNT(*) AS total_snapshots,
+    COUNT(DISTINCT date_key) AS dias_registrados,
+    COUNT(DISTINCT product_key) AS productos,
+    COUNT(DISTINCT store_key) AS sucursales
+FROM dbo.Fact_Inventario;
