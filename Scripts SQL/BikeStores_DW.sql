@@ -58,6 +58,8 @@ CREATE TABLE Dim_Empleados (
     staff_key INT IDENTITY(1,1) NOT NULL,
     staff_id  INT NOT NULL,
     full_name VARCHAR (510) NOT NULL,
+	active tinyint NOT NULL,
+	store_id INT NOT NULL,
     CONSTRAINT PK_Empleados PRIMARY KEY (staff_key)
 );
 

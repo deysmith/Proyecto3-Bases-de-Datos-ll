@@ -7,6 +7,6 @@
     <DTS:ConnectionManager
       DTS:ConnectRetryCount="1"
       DTS:ConnectRetryInterval="5"
-      DTS:ConnectionString="Data Source=Dey6;Initial Catalog=BikeStores;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Bikestores Integration Services Project-{2B3F51B9-32BC-4A62-8FE3-06379F450FB7}Dey6.BikeStores;Auto Translate=False;" />
+      DTS:ConnectionString="Data Source=Dey6\SQLSERVERDB;Initial Catalog=BikeStores;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Bikestores Integration Services Project-{2B3F51B9-32BC-4A62-8FE3-06379F450FB7}Dey6.BikeStores;" />
   </DTS:ObjectData>
 </DTS:ConnectionManager>
