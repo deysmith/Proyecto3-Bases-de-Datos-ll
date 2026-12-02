@@ -8,7 +8,9 @@ USE BikeStores_DW;
 -- Empleados: Concatenar el nombre y apellido
 SELECT 
     staff_id,
-    CONCAT(first_name, ' ', last_name) as full_name
+    CONCAT(first_name, ' ', last_name) as full_name,
+    active,
+    store_id
 FROM BikeStores_Stage.sales.staffs
 
 -- Clientes: Concatenar el nombre y apellido
@@ -106,7 +108,7 @@ INSERT INTO Dim_Fecha (
 GO
 
 WITH calendario AS (
-    SELECT CAST('2010-01-01' AS DATE) AS fecha
+    SELECT CAST('2016-01-01' AS DATE) AS fecha
     UNION ALL
     SELECT DATEADD(DAY, 1, fecha)
     FROM calendario
@@ -142,3 +144,8 @@ SELECT
     COUNT(DISTINCT product_key) AS productos,
     COUNT(DISTINCT store_key) AS sucursales
 FROM dbo.Fact_Inventario;
+
+select * from Dim_Fecha
+
+SELECT min(o.order_date), min(o.shipped_date), min(o.required_date)
+from BikeStores_Stage.sales.orders o
