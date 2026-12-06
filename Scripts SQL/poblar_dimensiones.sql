@@ -88,28 +88,38 @@ FROM BikeStores_DW.dbo.Dim_Fecha
 SET LANGUAGE Spanish;
 GO
 
-INSERT INTO Dim_Fecha (
-    date_key,
-    full_date,
-    year,
-    month,
-    month_name,
-    day,
-    day_name
-) VALUES (
-    0,
-    '19000101',
-    0,
-    0,
-    'Desconocido',
-    0,
-    'Desconocido'
-);
+IF NOT EXISTS (
+    SELECT 1
+    FROM Dim_Fecha
+    WHERE date_key = 0
+)
+BEGIN
+    INSERT INTO Dim_Fecha (
+        date_key,
+        full_date,
+        year,
+        month,
+        month_name,
+        day,
+        day_name
+    )
+    VALUES (
+        0,
+        '19000101',
+        0,
+        0,
+        'Desconocido',
+        0,
+        'Desconocido'
+    );
+END;
 GO
 
 WITH calendario AS (
     SELECT CAST('2016-01-01' AS DATE) AS fecha
+
     UNION ALL
+
     SELECT DATEADD(DAY, 1, fecha)
     FROM calendario
     WHERE fecha < '2030-12-31'
@@ -124,14 +134,19 @@ INSERT INTO Dim_Fecha (
     day_name
 )
 SELECT
-    CONVERT(INT, CONVERT(CHAR(8), fecha, 112)),
-    fecha,
-    YEAR(fecha),
-    MONTH(fecha),
-    DATENAME(MONTH, fecha),
-    DAY(fecha),
-    DATENAME(WEEKDAY, fecha)
-FROM calendario
+    CONVERT(INT, CONVERT(CHAR(8), c.fecha, 112)),
+    c.fecha,
+    YEAR(c.fecha),
+    MONTH(c.fecha),
+    DATENAME(MONTH, c.fecha),
+    DAY(c.fecha),
+    DATENAME(WEEKDAY, c.fecha)
+FROM calendario c
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM Dim_Fecha d
+    WHERE d.date_key = CONVERT(INT, CONVERT(CHAR(8), c.fecha, 112))
+)
 OPTION (MAXRECURSION 0);
 GO
 

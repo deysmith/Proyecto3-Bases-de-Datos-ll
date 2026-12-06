@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">DEY6</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFEeDpBaPsUqY11a9H+bW3QAAAAACAAAAAAAQZgAAAAEAACAAAAA++fknahS2vn4sGrxkDmMMxYaAy4jp7gxTnChXRiRSOgAAAAAOgAAAAAIAACAAAACEFeYVdgTleUtJUQ/8zdZmBoPTcH2+6+9E6zfeCjbeLpAAAADrsKCHYNorH1edTMHL0HRp1PTbDmTyllqCwfq1xF9qa6bCMQuSz0oFQvInWb41QB4HgIn6cNiNQkOEc8Oq19lNzRh0KnZhvt4bxVnW9rVfLpQmEaq5rxolBERSZFMATmxcKTYlkr9HamoilegAdeBAwloko0Zv2JcemHQrJcI1gFY+qXDW4QDlRnU00RJqL1pAAAAAJFraQlgKB0nAYIDE+DVRG5MBu/DBV8QXQeo3lAjvmGc42cEWfFmxFVp3jhMhM1wFdieHrytIUbWIEj5hC5X4gQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFEeDpBaPsUqY11a9H+bW3QAAAAACAAAAAAAQZgAAAAEAACAAAADhJwoP9KunL6Q/qkpEoXUVERY6W13qkXG7SKTJxNQRRwAAAAAOgAAAAAIAACAAAAAyFOT+P5xz+JstKde3NTwlGNjV9OSjSTWMzCsJX56N8pAAAACSfPsRy7WnCvBh7YD6Lm7Fibaete/yJgqa6b1M/kzr91FUZcUt+EgkT6zH8FseVULumxFSz/t/SLUGodWrjc/MV+8NTqEzz6wb/QuyvVj634PE+QlZpS0M4qgmlDs+PF4aqGbYkNYv/PF81Q8WzlhM3RwacdYzyJ1oWMN74cXcMcC4K8UnGYAReJSr4sflmVZAAAAA+rXru441tZyv2HTOp+im11LMw2jNaUNdi+38jIfx4S6Si4Uvhy3AXJic04X6/rz/7PGemdUZ0wyAPhHZTVZlIw==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -39,7 +39,6 @@
           <SSIS:Package SSIS:Name="Extract Orders.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Extract Order Items.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Extract Stocks.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="Dim Date.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Dim Stores.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Dim Staffs.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Dim Customers.dtsx" SSIS:EntryPoint="1" />
@@ -48,6 +47,7 @@
           <SSIS:Package SSIS:Name="Fact Ventas.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Orquestador.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Fact Inventario.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="Dim Date.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
           <SSIS:ConnectionManager SSIS:Name="Dey6.BikeStores_Stage.conmgr" />
@@ -82,7 +82,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Data Source=Dey6;Initial Catalog=BikeStores_Stage;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Bikestores Integration Services Project-{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}Dey6.BikeStores_Stage;Auto Translate=False;</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Data Source=Dey6\SQLSERVERDB;Initial Catalog=BikeStores_Stage;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Bikestores Integration Services Project-{B2D85D08-187E-41B4-82C4-D6CF18CCBC00}Dey6.BikeStores_Stage;</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -186,7 +186,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Dey6</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Dey6\SQLSERVERDB</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -230,7 +230,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Data Source=Dey6;Initial Catalog=BikeStores;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Bikestores Integration Services Project-{2B3F51B9-32BC-4A62-8FE3-06379F450FB7}Dey6.BikeStores;Auto Translate=False;</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Data Source=Dey6\SQLSERVERDB;Initial Catalog=BikeStores;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Bikestores Integration Services Project-{2B3F51B9-32BC-4A62-8FE3-06379F450FB7}Dey6.BikeStores;</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -334,7 +334,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Dey6</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Dey6\SQLSERVERDB</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -378,7 +378,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Data Source=Dey6;Initial Catalog=BikeStores_DW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Bikestores Integration Services Project-{35050419-F271-4B2E-9C50-813E540DB485}Dey6.BikeStores_DW;</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Data Source=Dey6\SQLSERVERDB;Initial Catalog=BikeStores_DW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Bikestores Integration Services Project-{35050419-F271-4B2E-9C50-813E540DB485}Dey6.BikeStores_DW;</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -482,7 +482,7 @@
                 <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="Value">Dey6</SSIS:Property>
+                <SSIS:Property SSIS:Name="Value">Dey6\SQLSERVERDB</SSIS:Property>
                 <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
               </SSIS:Properties>
             </SSIS:Parameter>
@@ -559,10 +559,10 @@
                 <SSIS:Property SSIS:Name="Name">Extract Brands</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">12</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">13</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{D47A1479-DD2E-4477-A854-EB2EECB5CE06}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{425E044A-F294-46A9-9366-B8BE3733B0E9}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -610,10 +610,10 @@
                 <SSIS:Property SSIS:Name="Name">Extract Staffs</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">12</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">13</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{70D3C7C1-2378-4CAD-91B9-A4F333C77F90}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{30FED3C1-090F-4A8B-A25E-5566B5C6A399}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -648,23 +648,6 @@
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionGUID">{E97CE17D-4ED8-40D4-A28C-0B92AB1C9426}</SSIS:Property>
-                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
-                <SSIS:Property SSIS:Name="Description">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
-              </SSIS:Properties>
-              <SSIS:Parameters />
-            </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="Dim Date.dtsx">
-              <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{936A13A7-36D5-4DF1-B2EA-9F762701C2A5}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Transform Dates</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionComments">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{49723493-7EA3-456E-9324-D02F60570A64}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -712,10 +695,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">6</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">9</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{E5AC4681-F4A0-48A6-BEA8-7685FA495791}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{CD9E7D1F-71F1-4AC5-BF13-EF3FCECA0D9A}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -801,6 +784,23 @@
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionGUID">{E3FF2B71-F8DF-46A4-9CFD-7C371DDDC0CC}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="Dim Date.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{26FAECBA-50F1-4575-BB7A-4D325ABB88C7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Dim Date</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{39821E93-37C4-4A0F-BC4F-562A90CC406E}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
