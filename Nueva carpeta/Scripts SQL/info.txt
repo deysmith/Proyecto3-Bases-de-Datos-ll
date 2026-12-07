@@ -1,1 +1,0 @@
-Aqui esta la creación y los inserts de la base de datos 
